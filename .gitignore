@@ -1,0 +1,10 @@
+target/
+model/
+clips/
+*.class
+*.iml
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
